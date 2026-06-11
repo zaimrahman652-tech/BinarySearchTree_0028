@@ -110,5 +110,16 @@ void postorder(node *ptr)
 }
 };
 
-        cout << endl;
-        switch (ch)
+int main()
+{
+    ninarytree obj;
+
+    while (true)
+    {
+        cout << "\menu" << endl;
+        cout << "1. Implement insert operation" << endl;
+        cout << "2. Implement inorder traversal" << endl;
+        cout << "3. Implement preorder traversal" << endl;
+        cout << "4. Implement postorder traversal" << endl;
+        cout << "5. Exit" << endl;
+        cout << "Enter your choice:(1-5): ";
