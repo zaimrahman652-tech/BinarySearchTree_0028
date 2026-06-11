@@ -40,3 +40,41 @@ void insert(string element)
  node *currentnode = NULL;
 
  search(element, parent, currentnode);
+
+ if (parent == NULL)
+ {
+    root = newnode;
+    return;
+ }
+
+ if (element < parent->info)
+ {
+    parent->leftchild = newnode;
+ }
+ else
+ {
+    parent->rightchild = newnode;
+ }
+}
+
+// THIS FUNCTION SEARCHES THE CURRENT NODE OF THE SPECIFIED NODE
+//as well as the current node's parent node
+void search(string element, node *&parent, node *&currentnode)
+{
+    currentnode = root;
+    parent = NULL;
+
+    while (currentnode != NULL && currentnode->info != element)
+    {
+        parent = currentnode;
+
+        if (element < currentnode->info)
+        {
+            currentnode = currentnode->leftchild;
+        }
+        else
+        {
+            currentnode = currentnode->rightchild;
+        }
+    }
+}
