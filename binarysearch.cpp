@@ -130,4 +130,12 @@ int main()
         cout << endl;
         switch (ch)
         {
-        
+        case '1':
+            {
+                string element;
+                cout << "Enter a string: ";
+                cin >> element;
+                obj.insert(element);
+                break;
+            }
+       
