@@ -138,4 +138,11 @@ int main()
                 obj.insert(element);
                 break;
             }
-       
+        case '2':
+            {
+                cout << "Inorder traversal: ";
+                obj.inorder(obj.root);
+                cout << endl;
+                break;
+            }
+        
