@@ -109,3 +109,6 @@ void postorder(node *ptr)
     }
 }
 };
+
+        cout << endl;
+        switch (ch)
