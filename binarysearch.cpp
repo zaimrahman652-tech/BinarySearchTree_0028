@@ -88,3 +88,13 @@ void inorder(node *ptr)
         inorder(ptr->rightchild);
     }
 }
+
+void preorder(node *ptr)
+{
+    if (ptr != NULL)
+    {
+        cout << ptr->info << " ";
+        preorder(ptr->leftchild);
+        preorder(ptr->rightchild);
+    }
+}
