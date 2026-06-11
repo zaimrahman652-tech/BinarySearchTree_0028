@@ -145,4 +145,18 @@ int main()
                 cout << endl;
                 break;
             }
+        case '3':
+            {
+                cout << "Preorder traversal: ";
+                obj.preorder(obj.root);
+                cout << endl;
+                break;
+            }
+        case '4':
+            {
+                cout << "Postorder traversal: ";
+                obj.postorder(obj.root);
+                cout << endl;
+                break;
+            }
         
