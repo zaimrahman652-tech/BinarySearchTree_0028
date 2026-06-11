@@ -78,3 +78,13 @@ void search(string element, node *&parent, node *&currentnode)
         }
     }
 }
+
+void inorder(node *ptr)
+{
+    if (ptr != NULL)
+    {
+        inorder(ptr->leftchild);
+        cout << ptr->info << " ";
+        inorder(ptr->rightchild);
+    }
+}
